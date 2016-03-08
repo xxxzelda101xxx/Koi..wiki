@@ -1,5 +1,7 @@
 ## Here you can see Koi.'s General commands and how to use them.
 
+### For admin commands, see https://github.com/xxxzelda101xxx/Koi./wiki/Admin-Commands
+
 #####`!best <mode> <osu username>`
   * Shows the top 5 plays of an osu user on the given mode.
     * Examples: `!best ctb exgon`  `!best standard hvick225`  `!best taiko _yu68`  `!best mania Yuko-`
