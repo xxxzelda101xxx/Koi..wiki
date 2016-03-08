@@ -1,5 +1,9 @@
 ## Here you can see Koi.'s Administrative commands and how to use them
 
+#####`!setlevel <level> @user`
+  * Sets the level of the mentioned user.
+    * Required level: `3`
+
 #####`!ban @user`
   * Bans the mentioned user from the server.
     * Required Permission: `Ban Members`
@@ -7,6 +11,14 @@
 #####`!kick @user`
   * Kicks the mentioned user from the server.
     * Required Permission: `Kick Members`
+
+#####`!mute @user <length of silence in minutes (optional)>`
+  * Mutes the mentioned user, which takes away their ability to send messages on the server. If a length is provided, the user will automatically be unmuted after that amount of time passes.
+    * Required Permission: `Manage Roles`
+
+#####`!unmute @user`
+  * Unmutes the mentioned user.
+    * Required Permission: `Manage Roles`
 
 #####`!leave`
   * Make Koi. leave the server. 
@@ -39,4 +51,56 @@
 #####`!delchannel <name>` 
   * Delete's a channel with the given name.  
     * Required Permission: `Manage Channels`
+
+#####`!setignore <yes/no>`
+  * Sets whether or not Koi. will respond to commands in the channel this command is used in. Anyone with a level of 3 or greater can still use commands.  
+    * Required level: `3`
+
+#####`!createrole <name>`
+* Creates a role with the given name.
+    * Required Permission: `Manage Roles`
+
+#####`!delrole <name>`
+* Deletes a role with the given name.
+    * Required Permission: `Manage Roles`
+
+#####`!addrole @user <role>`
+* Gives user a role with the given name.
+    * Required Permission: `Manage Roles`
+
+#####`!removerole @user <role>`
+* Removes user from a role with the given name.
+    * Required Permission: `Manage Roles`
+
+#####`!announce`
+* Toggles whether or not Koi. will send a message in the current channel when someone joins/leaves/gets banned/gets unbanned.
+    * Required level: `3`
+
+#####`!joinmessage <text|current>`
+* `!joinmessage current` shows the current message that will be displayed when a member joins.
+* `!joinmessage <text>` will change the join message. If you wish to mention a user in the join message, use `%user%`. If you want to include the server name, use `%server%`.
+    * Required level: `3`
+
+#####`!leavemessage <text|current>`
+* `!leavemessage current` shows the current message that will be displayed when a member leaves.
+* `!leavemessage <text>` will change the leave message. If you wish to mention a user in the leave message, use `%user%`. If you want to include the server name, use `%server%`.
+    * Required level: `3`
+
+#####`!punish @user <reason>`
+* Punishes the mentioned user. Depending on how many times the user has already been punished, different things will occur
+    * 1st Punish: 1st warning.
+    * 2nd Punish: 2nd and final warning.
+    * 3rd Punish: User is muted for 5 minutes.
+    * 4th Punish: User is muted for 15 minutes.
+    * 5th Punish: User is kicked from the server.
+    * 6th Punish: User is banned from the server.
+  * Required level: `3`
+
+#####`!status @user`
+* Shows the users current punish level and (if provided) the reason why they were punished.
+  * Required level: `3`
+
+#####`!punishlevel @user <level>`
+* Sets the users punish level.
+  * Required level: `3
 
