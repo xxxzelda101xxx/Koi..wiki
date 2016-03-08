@@ -79,11 +79,13 @@
 #####`!joinmessage <text|current>`
 * `!joinmessage current` shows the current message that will be displayed when a member joins.
 * `!joinmessage <text>` will change the join message. If you wish to mention a user in the join message, use `%user%`. If you want to include the server name, use `%server%`.
+* Example: %user% has joined %server%!
     * Required level: `3`
 
 #####`!leavemessage <text|current>`
 * `!leavemessage current` shows the current message that will be displayed when a member leaves.
 * `!leavemessage <text>` will change the leave message. If you wish to mention a user in the leave message, use `%user%`. If you want to include the server name, use `%server%`.
+* Example: %user% has decided to ditch us!
     * Required level: `3`
 
 #####`!punish @user <reason>`
