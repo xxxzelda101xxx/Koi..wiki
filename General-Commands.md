@@ -29,3 +29,7 @@
 
 #####`!koi <text>`
   * Lets you talk with Koi.
+
+#####`!whois @user`
+  * Shows some information about the mentioned user. 
+
