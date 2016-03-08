@@ -1,6 +1,11 @@
 ## Here you can see Koi.'s General commands and how to use them.
 
-### For admin commands, see https://github.com/xxxzelda101xxx/Koi./wiki/Admin-Commands
+### For admin commands, see 
+#### https://github.com/xxxzelda101xxx/Koi./wiki/Admin-Commands
+
+
+***
+
 
 #####`!best <mode> <osu username>`
   * Shows the top 5 plays of an osu user on the given mode.
