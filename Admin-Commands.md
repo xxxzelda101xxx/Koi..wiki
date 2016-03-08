@@ -21,5 +21,4 @@
 | !deleterole `<name>`                    | Manage Roles          | !deleterole `<name>` will delete a role with the given name.                                                                                                                   |
 | !addrole @user `<role>`                 | Manage Roles          | !addrole @user `<role>` will add the user to the given role.                                                                                                                   |
 | !removerole @user `<role>`              | Manage Roles          | !removerole @user `<role>` will remove the user from the given role.                                                                                                           |
-| !announce >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>| Required level: 3     | !announce will toggle whether or not Koi. will send a message in the current channel when someone joins/leaves/gets banned/gets unbanned                                       |
-      
+| !announce                               | Required level: 3     | !announce will toggle whether or not Koi. will send a message in the current channel when someone joins/leaves/gets banned/gets unbanned                                       |
