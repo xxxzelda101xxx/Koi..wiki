@@ -27,3 +27,5 @@
 #####`!botstatus`
   * Shows information about Koi.
 
+#####`!koi <text>`
+  * Lets you talk with Koi.
