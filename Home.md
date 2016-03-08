@@ -1,3 +1,3 @@
-Welcome to the KoiBot wiki!
+Welcome to the Koi. wiki!
 
-KoiBot is based off of WildBeast which you can find here: https://github.com/SteamingMutt/WildBeast
+Koi. is based off of WildBeast which you can find here: https://github.com/SteamingMutt/WildBeast
