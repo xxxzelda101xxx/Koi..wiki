@@ -1,4 +1,4 @@
-## Here you can see Koi.'s Administrative commands and how to use them
+## Here you can see Koi.'s Administrative commands and how to use them.
 
 #####`!setlevel <level> @user`
   * Sets the level of the mentioned user.
