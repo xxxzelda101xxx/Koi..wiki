@@ -1,0 +1,29 @@
+## Here you can see Koi.'s General commands and how to use them.
+
+#####`!best <mode> <osu username>`
+  * Shows the top 5 plays of an osu user on the given mode.
+    * Examples: `!best ctb exgon`  `!best standard hvick225`  `!best taiko _yu68`  `!best mania Yuko-`
+
+#####`!<mode> <osu username>`
+  *  Shows a lot of information about the osu user.
+    * Examples: `!ctb exgon`  `!standard hvick225`  `!taiko _yu68`  `!mania Yuko-`
+![](http://i.imgur.com/IqNLKM4.png)
+
+#####`!avatar @user`
+  * Shows the mentioned users avatar.
+
+#####`!anime <anime name>`
+  * Searches for a given anime on MAL and displays the synopsis.
+
+#####`!manga <manga name>`
+  * Searches for a given manga on MAL and displays the synopsis.
+
+#####`!server-info`
+  * Shows information about the server you use this command on.
+
+#####`!join-server Koi. <discord.gg invite>`
+  * Joins a discord server with a given invite.
+
+#####`!botstatus`
+  * Shows information about Koi.
+
