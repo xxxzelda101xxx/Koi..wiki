@@ -40,6 +40,9 @@
 #####`!lastmention`
   * Shows the last time you were mentioned in the current channel.
 
+#####`!names @user`
+  * Shows all known names @user has used.
+
 #####`!whois @user`
   * Shows some information about the mentioned user. 
 
