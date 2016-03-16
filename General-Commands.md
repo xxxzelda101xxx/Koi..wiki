@@ -37,6 +37,9 @@
 #####`!koi <text>`
   * Lets you talk with Koi.
 
+#####`!lastmention`
+  * Shows the last time you were mentioned in the current channel.
+
 #####`!whois @user`
   * Shows some information about the mentioned user. 
 
