@@ -104,5 +104,9 @@
 
 #####`!punishlevel @user <level>`
 * Sets the users punish level.
-  * Required level: `3
+  * Required level: `3`
 
+#####`!createcommand <command name> | <text>`
+* Creates a custom command with the specified name. When used, Koi. will send the <text> you entered.
+* To delete a command, use `!createcommand <command name>`
+  * Required level: `3`
