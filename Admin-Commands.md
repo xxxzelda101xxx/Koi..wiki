@@ -108,5 +108,13 @@
 
 #####`!createcommand <command name> | <text>`
 * Creates a custom command with the specified name. When used, Koi. will send the `<text>` you entered.
+* You can also use variables.
+    * %user% - Mentions the user that sent the message.
+    * %username% - The same as above but doesn't mention the user.
+    * %userid% - Shows the userid of the user that sent the message.
+    * %channelid% - Shows the current channel's id.
+    * %channelname% - Shows the current channel's name.
+    * %servername% - Shows the current server's name.
+    * %serverid% - Shows the current server's id.
 * To delete a command, use `!createcommand <command name>`
   * Required level: `3`
