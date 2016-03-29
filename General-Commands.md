@@ -3,7 +3,7 @@
 ### For admin commands, see 
 #### https://github.com/xxxzelda101xxx/Koi./wiki/Admin-Commands
 
-### If you need help, feel free to add me as a friend. 「zelda101」#1379
+##### If you need help, feel free to add me as a friend. 「zelda101」#1379
 
 #####`!best <mode> <osu username>`
   * Shows the top 5 plays of an osu user on the given mode.
