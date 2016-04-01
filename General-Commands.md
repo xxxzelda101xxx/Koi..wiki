@@ -5,6 +5,9 @@
 
 ##### If you need help, feel free to add me as a friend. 「zelda101」#1379
 
+#####`!support`
+  * Links to a server where you may contact us for support with Koi.
+
 #####`!best <mode> <osu username>`
   * Shows the top 5 plays of an osu user on the given mode.
     * Examples: `!best ctb exgon`  `!best standard hvick225`  `!best taiko _yu68`  `!best mania Yuko-`
