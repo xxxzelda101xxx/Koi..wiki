@@ -4,11 +4,11 @@
   * Sets the level of the mentioned user.
     * Required level: `3`
 
-#####`!ban @user`
+#####`!ban @user <reason>`
   * Bans the mentioned user from the server.
     * Required Permission: `Ban Members`
 
-#####`!kick @user`
+#####`!kick @user <reason>`
   * Kicks the mentioned user from the server.
     * Required Permission: `Kick Members`
 
@@ -117,4 +117,9 @@
     * %servername% - Shows the current server's name.
     * %serverid% - Shows the current server's id.
 * To delete a command, use `!createcommand <command name>`
+  * Required level: `3`
+
+#####`!setstafflog #channel`
+* Sets the given channel as a staff log.
+* Using a command such as `!punish`, `!kick`, `!ban` will send a message in this channel with information.
   * Required level: `3`
