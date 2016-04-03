@@ -8,6 +8,11 @@
 #####`!support`
   * Links to a server where you may contact us for support with Koi.
 
+#####`!trackosu <osu username>`
+  * Tracks the rank and pp of the user and sends a message when they gain pp.
+![](http://i.imgur.com/lvFelBG.png)
+  * Required level: `1`
+
 #####`!best <mode> <osu username>`
   * Shows the top 5 plays of an osu user on the given mode.
     * Examples: `!best ctb exgon`  `!best standard hvick225`  `!best taiko _yu68`  `!best mania Yuko-`
