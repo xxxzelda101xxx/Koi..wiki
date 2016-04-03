@@ -9,7 +9,7 @@
   * Links to a server where you may contact us for support with Koi.
 
 #####`!trackosu <osu username>`
-  * Tracks the rank and pp of the user and sends a message when they gain pp.
+  * Tracks the rank and pp of the user on osu!standard and sends a message when they gain pp.
 ![](http://i.imgur.com/lvFelBG.png)
   * Required level: `1`
 
