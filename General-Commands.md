@@ -45,6 +45,7 @@
 
 #####`!lastmention <#channel>`
   * Shows the last time you were mentioned in the specified channel. If no channel is specified, searched the current channel.
+  * Timestamp is in UTC.
 
 #####`!names @user`
   * Shows all known names @user has used.
