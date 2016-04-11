@@ -126,4 +126,5 @@
 
 #####`!setcoloruser <on | off>`
 * Sets whether or not anyone can change their own color with `!coloruser`.
+* Defaults to 'off'
   * Required Permission: `Manage Roles`
