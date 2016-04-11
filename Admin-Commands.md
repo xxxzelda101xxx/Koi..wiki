@@ -123,3 +123,7 @@
 * Sets the given channel as a staff log.
 * Using a command such as `!punish`, `!kick`, `!ban` will send a message in this channel with information.
   * Required level: `3`
+
+#####`!setcoloruser <on | off>`
+* Sets whether or not anyone can change their own color with `!coloruser`.
+  * Required Permission: `Manage Roles`
