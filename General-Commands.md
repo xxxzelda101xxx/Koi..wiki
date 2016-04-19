@@ -11,7 +11,6 @@
 #####`!track <osu | taiko | ctb | mania> <osu username>`
   * Tracks the rank and pp of the user on the given mode and sends a message when they gain more than 1pp.
     * Examples: `!track osu hvick225` `!track taiko garpo` `!track ctb exgon` `!track mania Yuko-`
-  * Required level: `1`
 
 #####`!best <mode> <osu username>`
   * Shows the top 5 plays of an osu user on the given mode.
