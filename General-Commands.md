@@ -5,13 +5,6 @@
 
 ##### If you need help, feel free to add me as a friend. zelda101#1379
 
-#####`!support`
-  * Links to a server where you may contact us for support with Koi.
-
-#####`!track <osu | taiko | ctb | mania> <osu username>`
-  * Tracks the rank and pp of the user on the given mode and sends a message when they gain more than 1pp.
-    * Examples: `!track osu hvick225` `!track taiko garpo` `!track ctb exgon` `!track mania Yuko-`
-
 #####`!best <mode> <osu username>`
   * Shows the top 5 plays of an osu user on the given mode.
     * Examples: `!best ctb exgon`  `!best standard hvick225`  `!best taiko _yu68`  `!best mania Yuko-`
@@ -33,8 +26,8 @@
 #####`!server-info`
   * Shows information about the server you use this command on.
 
-#####`!join-server Koi. <discord.gg invite>`
-  * Joins a discord server with a given invite.
+#####`!join-server
+  * Provides a link you can use to add Koi. to your own server.
 
 #####`!botstatus`
   * Shows information about Koi.
@@ -52,3 +45,6 @@
 #####`!whois @user`
   * Shows some information about the mentioned user. 
 
+#####`!roll <number>`
+  * Rolls a number between 1-100.
+  * If you provide a number, it will roll between 1 and the provided number.
