@@ -52,7 +52,7 @@
   * Delete's a channel with the given name.  
     * Required Permission: `Manage Channels`
 
-#####`!setignore <yes/no>`
+#####`!setignore <on/off>`
   * Sets whether or not Koi. will respond to commands in the channel this command is used in. Anyone with a level of 3 or greater can still use commands.  
     * Required level: `3`
 
@@ -108,7 +108,7 @@
 
 #####`!createcommand <command name> | <text>`
 * Creates a custom command with the specified name. When used, Koi. will send the `<text>` you entered.
-* You can also use variables.
+* You can also use the variables shown below.
     * %user% - Mentions the user that sent the message.
     * %username% - The same as above but doesn't mention the user.
     * %userid% - Shows the userid of the user that sent the message.
@@ -116,7 +116,10 @@
     * %channelname% - Shows the current channel's name.
     * %servername% - Shows the current server's name.
     * %serverid% - Shows the current server's id.
-* To delete a command, use `!createcommand <command name>`
+  * Required level: `3`
+
+#####`!deletecommand <command name>`
+* Deletes a previously created command.
   * Required level: `3`
 
 #####`!setstafflog #channel`
